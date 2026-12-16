@@ -1,0 +1,39 @@
+artifact_path: mlflow-artifacts:/1/models/m-a0567907b2c9408095cda4c72edc19cb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.1
+model_id: m-a0567907b2c9408095cda4c72edc19cb
+model_size_bytes: 1596048
+model_uuid: m-a0567907b2c9408095cda4c72edc19cb
+prompts: null
+run_id: 82c36a9f52bf4fb4b482990c682a6f1f
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "theta1", "required": true}, {"type": "double",
+    "name": "theta2", "required": true}, {"type": "double", "name": "theta3", "required":
+    true}, {"type": "double", "name": "theta4", "required": true}, {"type": "double",
+    "name": "theta5", "required": true}, {"type": "double", "name": "theta6", "required":
+    true}, {"type": "double", "name": "theta7", "required": true}, {"type": "double",
+    "name": "theta8", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-15 14:38:23.855378'
